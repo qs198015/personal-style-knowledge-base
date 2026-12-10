@@ -1,0 +1,29 @@
+{
+  "original": "个人形象设计完整档案_V2.0.zip",
+  "size": 9034261,
+  "sha256": "1a0e84d99dd5cbd2c0d69991e21ce0ac0977c92f66d97fd1455d59ae31047812",
+  "parts": [
+    {
+      "name": "完整档案_V2.0.zip.part01",
+      "size": 3000000,
+      "sha256": "75c83d1acbb92b805dd84f6a4e8e406b048e81de46927661b5448a38046696ee"
+    },
+    {
+      "name": "完整档案_V2.0.zip.part02",
+      "size": 3000000,
+      "sha256": "e29b00dd2596af2887f2a82fe45b6bab84fff120a28e785c9dc7b4a5526c3fe3"
+    },
+    {
+      "name": "完整档案_V2.0.zip.part03",
+      "size": 3000000,
+      "sha256": "a2124cc8b7dace2ee29da0350999db6a536cfd9125dedfa1dde47f469aa4b31a"
+    },
+    {
+      "name": "完整档案_V2.0.zip.part04",
+      "size": 34261,
+      "sha256": "303c5d7d9b30c62b7cf6399e50ade3d3ea2852db2ed83a9b2beb3e3e405eec1d"
+    }
+  ],
+  "restore": "按 parts 顺序逐字节拼接，不解压各分片；校验原件 SHA-256 后再解压。",
+  "note": "原始 ZIP 在 Drive 保留；GitHub 如无法单文件传输，则分片是该原件的无损镜像。"
+}
